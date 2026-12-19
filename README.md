@@ -11,8 +11,10 @@ Este projeto é o pipeline que trata esse dado: lê as planilhas, limpa, valida,
 ## Como rodar
 
 ```powershell
-git clone <url-do-repositorio> && cd painel-producao
-python -m venv .venv && .venv\Scripts\activate
+git clone https://github.com/ClementeRamom777/painel-producao.git
+cd painel-producao
+python -m venv .venv
+.venv\Scripts\Activate.ps1
 pip install -r requirements.txt
 python -m src.main tudo
 ```
@@ -211,15 +213,13 @@ Os testes cobrem as funções críticas de cada camada: os formatos de data e n�
 
 ---
 
-## Sobre uso de IA
+## Sobre o uso de IA
 
-O código deste projeto foi gerado com Claude Code a partir de uma especificação técnica escrita antes da primeira linha de código. Ela está neste repositório e define o modelo de dados, as regras de negócio, as quatro decisões de arquitetura e o critério de aceite de cada um dos dez blocos.
+Projeto de estudo para portfólio, concebido por mim e desenvolvido com IA (Claude Code) a partir de uma especificação técnica escrita antes da primeira linha de código. A especificação está neste repositório e define o modelo de dados, as regras de negócio, as quatro decisões de arquitetura e o critério de aceite de cada um dos dez blocos.
 
-A construção foi bloco a bloco, e nenhum começou antes de eu revisar, testar e aprovar o anterior. As decisões de projeto são minhas e estão registradas na especificação e no histórico de commits — entre elas: manter o modelo plano em vez de cabeçalho-detalhe e documentar o que essa simplificação custa; separar "conflito" de "duplicata" no relatório de qualidade, porque um exige investigação e o outro não; definir a meta de cada indicador; e amarrar máquina e tiragem ao produto, correção que veio de quase cinco anos de indústria gráfica e não de requisito escrito.
+A construção foi feita bloco a bloco, e nenhum começou antes de eu revisar, testar e aprovar o anterior. As decisões de projeto são minhas, entre elas: manter o modelo plano em vez de cabeçalho-detalhe e documentar o que essa simplificação custa; separar "conflito" de "duplicata" no relatório de qualidade, porque um exige investigação e o outro não; definir a meta de cada indicador; e amarrar máquina e tiragem ao produto.
 
-As saídas foram conferidas fora do programa: abri as planilhas geradas, e reconferi os indicadores de uma máquina com calculadora contra os dados brutos.
-
-O que ainda não fiz: reescrever o código à mão, módulo por módulo, até conseguir explicar cada parte sem consultar nada. É o próximo passo, e até ele terminar este repositório permanece privado.
+As saídas foram conferidas fora do programa: abri as planilhas geradas e reconferi os indicadores de uma máquina com calculadora contra os dados brutos.
 
 ---
 
